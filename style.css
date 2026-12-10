@@ -1,0 +1,44 @@
+@font-face{font-family:Lexend;font-weight:600;font-display:swap;src:url(fonts/lexend-latin-600-normal.woff) format("woff")}
+@font-face{font-family:Lexend;font-weight:700;font-display:swap;src:url(fonts/lexend-latin-700-normal.woff) format("woff")}
+@font-face{font-family:Atkinson;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff) format("woff")}
+@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff) format("woff")}
+
+:root{--rot:#c0392b;--blau:#2f5d8a;--text:#1f2328;--grau:#5b6168;--hell:#fffdf8;--linie:#e4ddd0}
+*{box-sizing:border-box}
+html{font-size:112.5%}
+body{margin:0;background:var(--hell);color:var(--text);font-family:Atkinson,Arial,sans-serif;line-height:1.6}
+.streifen{height:8px;background:linear-gradient(90deg,#c0392b 0 20%,#b8620a 20% 40%,#1f7a6d 40% 60%,#6a4c93 60% 80%,#2f5d8a 80%)}
+header,main,footer{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+header{padding-top:1.5rem;padding-bottom:.5rem}
+.marke{font-family:Lexend,Arial,sans-serif;font-weight:600;color:var(--blau);text-decoration:none;font-size:1rem}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;line-height:1.2;font-weight:700}
+h1{font-size:2.1rem;margin:1.5rem 0 .75rem}
+h2{font-size:1.4rem;margin:2.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1.75rem 0 .5rem}
+p,li{max-width:38rem}
+.lead{font-size:1.2rem;color:var(--grau)}
+.kicker{font-family:Lexend,Arial,sans-serif;font-weight:600;color:var(--rot);margin:2rem 0 0}
+.bild{display:block;width:100%;max-width:20rem;margin:1.5rem 0;border-radius:6px;box-shadow:0 10px 30px rgba(31,43,58,.18)}
+ol.schritte{list-style:none;padding:0;counter-reset:s}
+ol.schritte li{counter-increment:s;position:relative;padding-left:3rem;margin:0 0 1rem}
+ol.schritte li::before{content:counter(s);position:absolute;left:0;top:-.1rem;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--rot);color:#fff;font-family:Lexend,Arial,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center}
+.formular{border:2px solid var(--rot);border-radius:10px;padding:1.25rem;margin:1.5rem 0;background:#fff}
+.formular label{display:block;font-weight:700;margin-bottom:.4rem}
+.formular input[type=email]{width:100%;font:inherit;padding:.75rem;border:2px solid #9aa0a6;border-radius:6px}
+.formular input[type=email]:focus{outline:3px solid var(--blau);outline-offset:2px}
+.formular button{margin-top:1rem;font-family:Lexend,Arial,sans-serif;font-weight:600;font-size:1.05rem;color:#fff;background:var(--rot);border:0;border-radius:2rem;padding:.8rem 1.6rem;cursor:pointer}
+.formular button:focus{outline:3px solid var(--blau);outline-offset:3px}
+.klein{font-size:.9rem;color:var(--grau)}
+.hinweis{border-left:6px solid #e0b34a;background:#fff6dc;padding:1rem 1.25rem;margin:2rem 0;border-radius:0 6px 6px 0}
+.entwurf{border:2px dashed var(--grau);padding:1rem;margin:1rem 0;color:var(--grau);font-size:.95rem}
+.produkte{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin:1rem 0}
+.produkt{border:1px solid var(--linie);border-radius:8px;padding:1rem;background:#fff}
+.produkt h3{margin-top:0}
+a{color:var(--blau)}
+a:focus{outline:3px solid var(--blau);outline-offset:2px}
+footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;border-top:1px solid var(--linie);font-size:.9rem;color:var(--grau)}
+footer a{margin-right:1rem}
+address{font-style:normal}
+
+.knopf{display:inline-block;background:#c0392b;color:#fff;font-family:Lexend,Arial,sans-serif;font-weight:600;padding:.8rem 1.3rem;border-radius:8px;text-decoration:none;margin:.5rem 0 1rem}
+.knopf:hover,.knopf:focus{background:#962d22;color:#fff}
