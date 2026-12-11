@@ -1,73 +1,178 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kostenlose ADHS-Notfallkarte zum Ausdrucken · Toolmaster</title>
-<meta name="description" content="Die ADHS-Notfallkarte für Erwachsene: fünf kleine Schritte für Momente, in denen du festhängst. Kostenlos als PDF, in Farbe und drucksparend.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADHS-Notfallkarte kostenlos als PDF zum Ausdrucken · Toolmaster</title>
+  <meta name="description" content="Fünf kleine Schritte für den Anfang. Lade die ADHS-Notfallkarte direkt als PDF herunter, in Farbe oder drucksparend. Kostenlos und ohne Anmeldung.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Nur die Downloadseite. Die übrigen Seiten nutzen weiterhin das gemeinsame Stylesheet. */
+    :root{--tinte:#182a38;--petrol:#11675e;--papier:#faf8f1;--rot:#ae3829}
+    html{scroll-padding-top:1rem}
+    body{color:var(--tinte);line-height:1.5;overflow-wrap:anywhere}
+    header,main,footer{max-width:62rem;padding-inline:clamp(1rem,4vw,2rem)}
+    header,footer{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}
+    header{padding-block:1.1rem;border-bottom:1px solid var(--linie)}
+    .marke{display:inline-flex;align-items:center;gap:.5rem;color:var(--tinte);font-size:1.16rem;font-weight:700}
+    .marke svg{width:1.55rem;height:1.55rem;color:var(--petrol)}
+    a{text-underline-offset:.2em;text-decoration-thickness:.07em}
+    a:hover{text-decoration-thickness:.13em}
+    a:focus-visible,summary:focus-visible{outline:3px solid var(--blau);outline-offset:4px}
+    header>a:last-child,.verweis{font-weight:700;font-size:.95rem}
+    .start,.beispiel{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(1.7rem,5vw,4rem);align-items:center}
+    .start{padding-block:clamp(1.8rem,4.2vw,3.2rem)}
+    .rubrik{display:block;color:var(--petrol);font:bold .8rem/1.45 Lexend,Arial,sans-serif;letter-spacing:.085em;text-transform:uppercase;margin:0 0 .7rem}
+    .start .rubrik{color:var(--rot)}
+    h1{font-size:clamp(2rem,4.9vw,3.45rem);line-height:1.06;letter-spacing:-.043em;margin:.2rem 0 1rem}
+    h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.18;letter-spacing:-.028em;margin:.2rem 0 .8rem;text-wrap:balance}
+    .lead{font-size:clamp(1.05rem,2vw,1.22rem);margin:.4rem 0 1.15rem;line-height:1.42;color:var(--tinte)}
+    .details,.klein{font-size:.92rem;color:#46545e}
+    .details{margin:.65rem 0 1rem}
+    .aktionen{display:flex;gap:.6rem;flex-wrap:wrap;align-items:stretch}
+    .aktion{display:inline-flex;gap:.5rem;align-items:center;justify-content:center;text-align:center;padding:.82rem 1rem;border-radius:.45rem;background:var(--rot);color:white;text-decoration:none;font:600 .94rem/1.35 Lexend,Arial,sans-serif;border:2px solid transparent;min-height:2.9rem}
+    .aktion svg{flex:none;width:1.16rem;height:1.16rem}
+    .aktion:hover{background:#872b20}
+    .hell{color:var(--tinte);background:white;border-color:#516372}
+    .hell:hover{background:#f1f3f5}
+    .vorschau{position:relative;margin:0;display:grid;place-items:center;isolation:isolate;padding:1.5rem;min-width:0;background:#f0ece1;border-radius:.8rem}
+    .vorschau:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#9b8b673f .9px,transparent 1px);background-size:.75rem .75rem}
+    .vorschau a{display:block;max-width:15rem;transform:rotate(3deg);border-radius:2px}
+    .vorschau img{display:block;width:100%;height:auto;box-shadow:0 .6rem 1.4rem #44391929,0 1px 5px #44391924}
+    .vorschau:after{content:"";position:absolute;top:.85rem;left:50%;width:5.7rem;height:1.3rem;background:#efce859e;transform:translateX(-50%) rotate(-5deg);pointer-events:none}
+    details{border-block:1px solid var(--linie);padding:0}
+    summary{cursor:pointer;font:600 1rem/1.4 Lexend,Arial,sans-serif;padding:1rem 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";font:400 1.65rem/1 Arial;color:var(--petrol)}
+    details[open] summary:after{content:"−"}
+    ol.schritte{margin:.6rem 0 1.2rem}
+    ol.schritte li{min-height:2rem;margin-bottom:.6rem;padding-left:2.65rem}
+    ol.schritte li:before{font-size:.9rem;width:1.8rem;height:1.8rem}
+    .beispiel{padding:clamp(2rem,5vw,3.25rem) 0}
+    .beispiel p{margin:.75rem 0}
+    .blatt{border:1px solid var(--linie);border-top:5px solid var(--petrol);padding:clamp(1rem,3.5vw,1.55rem);background:white;border-radius:.18rem;box-shadow:0 .4rem 1rem #4439190d;margin:0}
+    .blatt figcaption{font:700 1.22rem Lexend,Arial,sans-serif;display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+    .blatt figcaption span{color:var(--petrol);font-size:.8rem;font-weight:600}
+    .blatt dl{margin:0}
+    .blatt dt{font-weight:bold;font-size:.9rem;margin-top:.85rem}
+    .blatt dd{font-size:1.04rem;color:#234f77;border-bottom:1px solid #b1c6c1;padding:.12rem 0 .35rem;margin:0}
+    .kauf{background:var(--petrol);margin:.4rem 0 .25rem}
+    .kauf:hover{background:#0b4b44}
+    .preis{white-space:nowrap;font-weight:700}
+    .info{margin:1rem 0 0}
+    footer{margin-top:1.4rem;padding-block:1rem 2rem;justify-content:flex-start;column-gap:1.2rem}
+    footer a{margin:0}
+    @media(max-width:50rem){
+      .start,.beispiel{grid-template-columns:1fr;gap:1.3rem}
+      .vorschau a{max-width:11rem}
+      .start{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+      .beispiel .blatt{max-width:30rem}
+      .aktion{padding-inline:.85rem}
+    }
+    @media(max-width:38rem){
+      header{padding-block:.8rem}
+      .marke{font-size:1rem;gap:.25rem}
+      .marke svg{width:1.3rem;height:1.3rem}
+      header>a:last-child{font-size:.86rem}
+      .start{display:block;padding-block:1.4rem .8rem}
+      .rubrik{font-size:.72rem;letter-spacing:.065em;margin-bottom:.5rem}
+      h1{font-size:clamp(1.85rem,9.3vw,2.4rem);margin-bottom:.75rem}
+      .lead{font-size:1.04rem}
+      .aktion{width:100%;padding-block:.72rem}
+      .aktionen{gap:.5rem}
+      .vorschau{margin-top:1rem;padding:1rem;display:block;overflow:hidden}
+      .vorschau a{width:100%;max-width:20rem;margin:auto;transform:none;display:block;overflow:hidden;aspect-ratio:2.32}
+      .vorschau img{margin-top:-23%;box-shadow:none}
+      .vorschau:after{display:none}
+      .details,.klein{font-size:.9rem}
+      summary{font-size:.95rem}
+      .beispiel{padding-block:1.65rem;gap:1rem}
+    }
+  </style>
 </head>
 <body>
-<div class="streifen"></div>
+<div class="streifen" aria-hidden="true"></div>
 <header>
-  <a class="marke" href="index.html">Toolmaster · Vorlagen für Erwachsene mit ADHS</a>
+  <a class="marke" href="index.html">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="6"/><path d="m9 16 5 5 10-11"/></svg>
+    Toolmaster
+  </a>
+  <a href="#vorlagen">Tagesplan <span aria-hidden="true">↓</span></a>
 </header>
 <main>
-  <p class="kicker">Kostenlos als PDF</p>
-  <h1>Die ADHS-Notfallkarte</h1>
-  <p class="lead">Fünf kleine Schritte für Momente, in denen du festhängst und nicht anfangen kannst. Zum Ausdrucken, in Farbe und drucksparend.</p>
-
-  <p><a class="knopf" href="#download">Zum kostenlosen Download</a></p>
-
-  <img class="bild" src="img/notfallkarte_vorschau.jpg" width="720" height="1019" alt="Vorschau der Notfallkarte: eine große Karte „Wenn ich festhänge“ mit fünf Schritten und vier kleine Karten zum Ausschneiden.">
-
-  <h2>Was auf der Karte steht</h2>
-  <ol class="schritte">
-    <li><strong>Bewegen:</strong> Wasser trinken, Fenster auf oder Hampelmänner.</li>
-    <li><strong>Benennen:</strong> „Ich hänge fest. Das geht vorbei.“</li>
-    <li><strong>Kleinster Handgriff:</strong> Womit könnte ich anfangen?</li>
-    <li><strong>Runterzählen:</strong> 5, 4, 3, 2, 1 und los.</li>
-    <li><strong>Zwei Minuten:</strong> Timer stellen. Danach kann ich aufhören.</li>
-  </ol>
-  <p>Eine große Karte ist für Schreibtisch oder Kühlschrank gedacht, vier kleine passen in den Geldbeutel.</p>
-
-  <h2 id="download">Karte herunterladen</h2>
-  <p>Kostenlos, ohne Anmeldung. Such dir eine Fassung aus:</p>
-  <div class="produkte">
-    <div class="produkt">
-      <h3>In Farbe</h3>
-      <p>Mit farbigen Markierungen, gut für Kühlschrank und Schreibtisch.</p>
-      <a href="pdf/Notfallkarte_Farbe.pdf" download>PDF in Farbe herunterladen</a>
+  <section class="start" aria-labelledby="titel">
+    <div>
+      <p class="rubrik">Kostenlos · Ohne Anmeldung</p>
+      <h1 id="titel">Die ADHS-<wbr>Notfallkarte</h1>
+      <p class="lead">Ein Stapel Briefe liegt vor dir. Wo anfangen? Auf der Karte findest du fünf kleine Schritte für solche Momente.</p>
+      <div class="aktionen" id="download">
+        <a class="aktion" href="pdf/Notfallkarte_Farbe.pdf" download>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>PDF in Farbe
+        </a>
+        <a class="aktion hell" href="pdf/Notfallkarte_drucksparend.pdf" download>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Drucksparendes PDF
+        </a>
+      </div>
+      <p class="details">Du bekommst eine Seite zum Ausdrucken mit einer großen Karte für den Kühlschrank und vier kleinen für den Geldbeutel.</p>
+      <a class="verweis" href="#vorlagen">Tagesplan im Komplettsystem <span aria-hidden="true">↓</span></a>
     </div>
-    <div class="produkt">
-      <h3>Drucksparend</h3>
-      <p>Wenig Farbe, spart Tinte. Auch gut in Schwarz-Weiß.</p>
-      <a href="pdf/Notfallkarte_drucksparend.pdf" download>PDF drucksparend herunterladen</a>
+    <figure class="vorschau">
+      <a href="pdf/Notfallkarte_Farbe.pdf" aria-label="Die ganze Notfallkarte als PDF ansehen"><img src="img/notfallkarte_vorschau.jpg" width="720" height="1019" alt="Vorschau der Notfallkarte „Wenn ich festhänge“. Den Text kannst du direkt darunter aufklappen."></a>
+    </figure>
+  </section>
+  <details id="schritte">
+    <summary>Die fünf Schritte hier lesen</summary>
+    <ol class="schritte">
+      <li><strong>Bewegen.</strong> Wasser trinken, das Fenster öffnen oder Hampelmänner machen.</li>
+      <li><strong>Benennen.</strong> „Ich hänge fest. Das geht vorbei.“</li>
+      <li><strong>Den kleinsten Handgriff finden.</strong> Womit könnte ich anfangen?</li>
+      <li><strong>Runterzählen.</strong> 5, 4, 3, 2, 1 und los.</li>
+      <li><strong>Zwei Minuten.</strong> Timer stellen. Danach kann ich aufhören.</li>
+    </ol>
+    <p>Falls der Anfang schwerfällt, kannst du es in einer halben Stunde noch einmal versuchen.</p>
+  </details>
+  <section class="beispiel" id="vorlagen" aria-labelledby="mehr" tabindex="-1">
+    <div>
+      <p class="rubrik">Tagesplanung für Erwachsene</p>
+      <h2 id="mehr">Ein Brief ist offen. Was steht heute an?</h2>
+      <p>„Mein Tag“ lässt Platz für eine wichtige Aufgabe, den ersten Handgriff und bis zu drei kleine Aufgaben. Fristen gehören in den Kalender. Nach einer Pause fängst du auf einem neuen Blatt ohne Datum an.</p>
+      <p>Im Komplettsystem bekommst du das 43-seitige Arbeitsbuch, zehn Beilagen mit Tagesplan und Notfallkarte sowie zwei Handykarten.</p>
+      <p><span class="preis">12,90 €</span> einmalig inkl. MwSt. in Deutschland · ZIP-Download</p>
+      <a class="aktion kauf" href="https://www.checkout-ds24.com/product/768341">Angebot bei Digistore24 <span aria-hidden="true">→</span></a>
+      <p class="klein">Verkäufer ist die Digistore24 GmbH. Den Endpreis für dein Land siehst du vor dem Kauf.</p>
     </div>
-  </div>
-
-  <div class="hinweis">
-    <strong>Wichtig:</strong> Die Notfallkarte ist ein Hilfsmittel für den Alltag. Sie ersetzt keine Diagnose, Therapie oder Medikation.
-  </div>
-
-  <h2>Mehr Vorlagen</h2>
-  <p>Die Karte gehört zu „Das Neuronale Fokus- &amp; Notfallsystem“. Beide Pakete gibt es als PDF zum Herunterladen.</p>
-  <div class="produkte">
-    <div class="produkt">
-      <h3>Notfall-Starter, 9 €</h3>
-      <p>Notfallkarte, Brain-Dump-Vorlage mit Später-Liste und zwei Handykarten als Sperrbildschirm.</p>
-      <a href="https://www.etsy.com/de/listing/4619084305?utm_source=notfallkarte-seite&amp;utm_medium=organic&amp;utm_campaign=gratis">Zum Notfall-Starter auf Etsy</a>
-    </div>
-    <div class="produkt">
-      <h3>Komplettsystem, 12,90 €</h3>
-      <p>Arbeitsbuch mit 43 Seiten und fünf Modulen, zehn Beilagen zum Ausfüllen und zwei Handykarten.</p>
-      <a href="https://www.etsy.com/de/listing/4619079551?utm_source=notfallkarte-seite&amp;utm_medium=organic&amp;utm_campaign=gratis">Zum Komplettsystem auf Etsy</a>
-    </div>
-  </div>
-  <p class="klein">Endpreise. Einmalkauf, kein Abo. Der Kauf läuft über Etsy. Das Komplettsystem gibt es auch über <a href="https://www.checkout-ds24.com/product/768341">Digistore24</a>.</p>
+    <figure class="blatt">
+      <figcaption>Mein Tag <span>Ausfüllbeispiel</span></figcaption>
+      <dl>
+        <dt>Das Wichtigste heute</dt>
+        <dd>Die offene Rechnung prüfen.</dd>
+        <dt>Damit fange ich an</dt>
+        <dd>Das Fälligkeitsdatum in den Kalender eintragen.</dd>
+        <dt>Eine kleine Sache</dt>
+        <dd>Den Beleg abheften.</dd>
+        <dt>Parkplatz für morgen</dt>
+        <dd>Neue Ordneretiketten besorgen.</dd>
+      </dl>
+    </figure>
+  </section>
+  <details>
+    <summary>Was ist im kleineren Notfall-Starter?</summary>
+    <p>Zur kostenlosen Karte kommen das zweiseitige Blatt „Alles aufschreiben“ mit Später-Liste und die Handykarten „Notfall“ und „Minimal-Modus“ dazu. Das Arbeitsbuch und „Mein Tag“ gehören nur zum Komplettsystem.</p>
+    <p class="klein">9 € einmalig inkl. MwSt. in Deutschland. Den Endpreis für dein Land zeigt Etsy vor dem Kauf an.</p>
+    <p><a href="https://www.etsy.com/de/listing/4619084305?utm_source=notfallkarte-seite&amp;utm_medium=organic&amp;utm_campaign=gratis">Zum Notfall-Starter auf Etsy</a></p>
+  </details>
+  <details>
+    <summary>Wie nutze ich die Dateien?</summary>
+    <p>Die kostenlose Karte kannst du direkt öffnen und ausdrucken. Die beiden kostenpflichtigen Pakete lädst du nach der Zahlung als ZIP-Datei herunter. Entpacke sie und öffne „00_Lies_mich_zuerst.pdf“.</p>
+    <p>Die Planungsblätter haben ausfüllbare Felder für geeignete PDF-Programme. Arbeitsbuch und Notfallkarte sind zum Lesen. Die Handykarten gibt es als PNG und PDF. Du darfst alles für dich selbst ausdrucken. Weitergabe und Weiterverkauf sind ausgeschlossen.</p>
+    <p>Das Arbeitsbuch „Das Neuronale Fokus- &amp; Notfallsystem“ enthält auch einen Masterprompt und 15 KI-Vorlagen. Ein KI-Dienst ist nicht enthalten. Die übrigen Vorlagen kannst du ohne KI verwenden. Bei der Erstellung kam KI zum Einsatz.</p>
+  </details>
+  <p class="klein info">Die Karte und die Vorlagen sind Alltagshilfen. Sie ersetzen keine Diagnose, Therapie oder medizinische Notfallversorgung.</p>
 </main>
 <footer>
-  <a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><span>toolmaster24@proton.me</span>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+  <a href="mailto:toolmaster24@proton.me">toolmaster24@proton.me</a>
 </footer>
 </body>
 </html>
